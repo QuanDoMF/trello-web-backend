@@ -5,7 +5,7 @@
   "author": "tquandoo",
   "description": "trello web",
   "engines": {
-    "node": "18.16.0"
+    "node": "20.x"
   },
   "scripts": {
     "lint": "eslint src --ext js --report-unused-disable-directives --max-warnings 0",
